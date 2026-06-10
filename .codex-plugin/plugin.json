@@ -1,0 +1,37 @@
+{
+  "name": "ai-bridge-advisor",
+  "version": "0.1.0",
+  "description": "Coordinate Claude Code and Codex advisors with shared handoff memory.",
+  "author": {
+    "name": "zejio",
+    "url": "https://github.com/zejio"
+  },
+  "homepage": "https://github.com/zejio/ai-bridge-advisor-plugin",
+  "repository": "https://github.com/zejio/ai-bridge-advisor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "claude-code",
+    "advisor",
+    "orchestration",
+    "handoff"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Bridge Advisor",
+    "shortDescription": "Coordinate Codex and Claude advisors.",
+    "longDescription": "AI Bridge Advisor installs a reusable skill and project bridge for coordinating Claude Code and Codex. It keeps one writer, runs Opus and GPT-5.5 as read-only advisors, uses gpt-5.4-mini for triage, and records shared handoff state in .ai-bridge.",
+    "developerName": "zejio",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills",
+      "Automation",
+      "Project setup"
+    ],
+    "defaultPrompt": [
+      "Install AI Bridge Advisor in this project.",
+      "Run advisor review before implementation.",
+      "Show the latest AI Bridge handoff."
+    ]
+  }
+}
